@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A04A"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#5C2E0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield shape -->
+  <path d="M100 10 L185 55 L185 130 Q185 180 100 210 Q15 180 15 130 L15 55 Z"
+        fill="url(#shieldGrad)" stroke="#D4A04A" stroke-width="3"/>
+
+  <!-- Inner shield border -->
+  <path d="M100 25 L172 62 L172 125 Q172 170 100 195 Q28 170 28 125 L28 62 Z"
+        fill="none" stroke="#D4A04A" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Star -->
+  <polygon points="100,32 105,45 120,45 108,54 112,68 100,60 88,68 92,54 80,45 95,45"
+            fill="#D4A04A"/>
+
+  <!-- Mountain (Gunung Lawu) -->
+  <polygon points="60,160 100,110 140,160" fill="#2D5A27" opacity="0.8"/>
+  <polygon points="75,160 100,125 125,160" fill="#3A7A35" opacity="0.6"/>
+
+  <!-- Bull silhouette -->
+  <g transform="translate(70, 100)">
+    <!-- Body -->
+    <ellipse cx="30" cy="20" rx="22" ry="12" fill="#D4A04A"/>
+    <!-- Head -->
+    <ellipse cx="50" cy="15" rx="10" ry="8" fill="#D4A04A"/>
+    <!-- Horns -->
+    <path d="M48 8 Q52 0 56 6" fill="none" stroke="#D4A04A" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M42 6 Q38 -2 34 4" fill="none" stroke="#D4A04A" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Legs -->
+    <rect x="16" y="28" width="4" height="14" rx="2" fill="#D4A04A"/>
+    <rect x="26" y="28" width="4" height="14" rx="2" fill="#D4A04A"/>
+    <rect x="34" y="28" width="4" height="14" rx="2" fill="#D4A04A"/>
+    <rect x="42" y="28" width="4" height="14" rx="2" fill="#D4A04A"/>
+    <!-- Tail -->
+    <path d="M10 18 Q4 14 6 8" fill="none" stroke="#D4A04A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Rice stalks left -->
+  <g transform="translate(38, 70)" opacity="0.9">
+    <line x1="0" y1="30" x2="0" y2="0" stroke="#D4A04A" stroke-width="2"/>
+    <ellipse cx="-4" cy="5" rx="3" ry="6" fill="#D4A04A" transform="rotate(-15,-4,5)"/>
+    <ellipse cx="4" cy="8" rx="3" ry="6" fill="#D4A04A" transform="rotate(15,4,8)"/>
+    <ellipse cx="-3" cy="15" rx="3" ry="5" fill="#D4A04A" transform="rotate(-10,-3,15)"/>
+    <ellipse cx="3" cy="20" rx="3" ry="5" fill="#D4A04A" transform="rotate(10,3,20)"/>
+  </g>
+
+  <!-- Cotton right -->
+  <g transform="translate(155, 75)" opacity="0.9">
+    <line x1="0" y1="28" x2="5" y2="0" stroke="#D4A04A" stroke-width="2"/>
+    <circle cx="2" cy="4" r="4" fill="#D4A04A" opacity="0.7"/>
+    <circle cx="-2" cy="10" r="3.5" fill="#D4A04A" opacity="0.7"/>
+    <circle cx="5" cy="14" r="3" fill="#D4A04A" opacity="0.7"/>
+    <circle cx="1" cy="20" r="3.5" fill="#D4A04A" opacity="0.7"/>
+  </g>
+
+  <!-- Water/rice terraces at bottom -->
+  <path d="M45 165 Q55 158 65 165 Q75 158 85 165 Q95 158 105 165 Q115 158 125 165 Q135 158 145 165 Q155 158 160 165"
+        fill="none" stroke="#87CEEB" stroke-width="2" opacity="0.6"/>
+  <path d="M50 175 Q60 168 70 175 Q80 168 90 175 Q100 168 110 175 Q120 168 130 175 Q140 168 150 175"
+        fill="none" stroke="#87CEEB" stroke-width="2" opacity="0.5"/>
+
+  <!-- Text -->
+  <text x="100" y="205" font-family="serif" font-size="16" font-weight="bold" fill="#D4A04A" text-anchor="middle" letter-spacing="3">NGAWI</text>
+</svg>
